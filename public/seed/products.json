@@ -1,0 +1,152 @@
+[
+ {
+  "id": "seed00",
+  "name": "White Cat-Eye Mirror Shades",
+  "category": "Shades",
+  "price": 15000,
+  "oldPrice": 0,
+  "img": "/seed/00.jpg",
+  "colors": [],
+  "soldOut": false,
+  "at": 1796530976901
+ },
+ {
+  "id": "seed01",
+  "name": "Silver Oversized Square Shades",
+  "category": "Shades",
+  "price": 15000,
+  "oldPrice": 0,
+  "img": "/seed/01.jpg",
+  "colors": [],
+  "soldOut": false,
+  "at": 1796530975901
+ },
+ {
+  "id": "seed02",
+  "name": "Crystal Rimless Shield Shades",
+  "category": "Shades",
+  "price": 15000,
+  "oldPrice": 0,
+  "img": "/seed/02.jpg",
+  "colors": [],
+  "soldOut": false,
+  "at": 1796530974901
+ },
+ {
+  "id": "seed03",
+  "name": "Rose Rimless Crystal Shades",
+  "category": "Shades",
+  "price": 15000,
+  "oldPrice": 0,
+  "img": "/seed/03.jpg",
+  "colors": [],
+  "soldOut": false,
+  "at": 1796530973901
+ },
+ {
+  "id": "seed04",
+  "name": "Silver Wire Wrap Shades",
+  "category": "Shades",
+  "price": 15000,
+  "oldPrice": 0,
+  "img": "/seed/04.jpg",
+  "colors": [],
+  "soldOut": false,
+  "at": 1796530972901
+ },
+ {
+  "id": "seed05",
+  "name": "Gold Jewelled Gradient Shades",
+  "category": "Shades",
+  "price": 15000,
+  "oldPrice": 0,
+  "img": "/seed/05.jpg",
+  "colors": [],
+  "soldOut": false,
+  "at": 1796530971901
+ },
+ {
+  "id": "seed06",
+  "name": "Burgundy Oversized Shield Shades",
+  "category": "Shades",
+  "price": 15000,
+  "oldPrice": 0,
+  "img": "/seed/06.jpg",
+  "colors": [],
+  "soldOut": false,
+  "at": 1796530970901
+ },
+ {
+  "id": "seed07",
+  "name": "Leopard Jewelled Cap",
+  "category": "Caps",
+  "price": 10000,
+  "oldPrice": 0,
+  "img": "/seed/07.jpg",
+  "colors": [
+   {
+    "name": "Brown"
+   },
+   {
+    "name": "Tan"
+   }
+  ],
+  "soldOut": false,
+  "at": 1796530969901
+ },
+ {
+  "id": "seed08",
+  "name": "Black & White Print Scarf",
+  "category": "Scarves",
+  "price": 8000,
+  "oldPrice": 0,
+  "img": "/seed/08.jpg",
+  "colors": [],
+  "soldOut": false,
+  "at": 1796530968901
+ },
+ {
+  "id": "seed09",
+  "name": "Blue Floral Silk Scarf",
+  "category": "Scarves",
+  "price": 8000,
+  "oldPrice": 0,
+  "img": "/seed/09.jpg",
+  "colors": [],
+  "soldOut": false,
+  "at": 1796530967901
+ },
+ {
+  "id": "seed10",
+  "name": "Lace Sequin Headband",
+  "category": "Headbands",
+  "price": 5000,
+  "oldPrice": 0,
+  "img": "/seed/10.jpg",
+  "colors": [
+   {
+    "name": "Pink"
+   },
+   {
+    "name": "Black"
+   }
+  ],
+  "soldOut": false,
+  "at": 1796530966901
+ },
+ {
+  "id": "seed11",
+  "name": "Black Braided Gold Buckle Headband",
+  "category": "Headbands",
+  "price": 5000,
+  "oldPrice": 0,
+  "img": "/seed/11.jpg",
+  "colors": [
+   {
+    "name": "Black"
+   }
+  ],
+  "soldOut": false,
+  "at": 1796530965901
+ }
+]

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Torera – Shades & More</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Archivo:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0d0c;--paper:#fafafa;--panel:#f0efec;--line:#dcdad4;--stone:#625f58;--gold:#b8923a;--goldtx:#7a5c14;--oninkgold:#d9b45a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+:root[data-theme="dark"]{--ink:#f5f3ee;--paper:#0d0d0c;--panel:#171715;--line:#2c2b28;--stone:#a39f95;--goldtx:#d9b45a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 'Archivo',Arial,sans-serif}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--paper);border-bottom:2px solid var(--gold);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;font:400 26px 'Anton',Impact,sans-serif;letter-spacing:.04em}
+.brand svg{width:40px;height:40px}
+.hd{display:flex;align-items:center;gap:22px}
+.hd a{text-decoration:none;color:inherit;font-size:15px}
+.link{background:none;border:0;cursor:pointer;font-size:15px;padding:6px 0}
+.link:hover,.hd a:hover{text-decoration:underline;text-underline-offset:6px}
+.count{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:11px;background:var(--gold);color:#0d0d0c;font-size:13px;font-weight:500;margin-left:6px}
+.hero{background:#0d0d0c;color:#f5f3ee;text-align:center;padding:72px 0 64px}
+.hero .emblem{width:min(220px,50vw);height:auto;color:var(--oninkgold)}
+.hero h1{margin:6px 0 0;font:400 clamp(72px,17vw,180px)/.95 'Anton',Impact,sans-serif}
+.tag{display:flex;align-items:center;gap:18px;justify-content:center;letter-spacing:.38em;font-size:clamp(14px,2.4vw,22px);margin-top:10px;color:var(--oninkgold)}
+.tag::before,.tag::after{content:"";height:3px;width:clamp(30px,9vw,100px);background:var(--oninkgold)}
+.lede{max-width:32em;margin:32px auto 28px;font:italic 500 clamp(22px,3.2vw,30px)/1.4 'Cormorant Garamond',Georgia,serif}
+.btn{display:inline-block;padding:13px 28px;background:var(--gold);color:#0d0d0c;border:2px solid var(--gold);text-decoration:none;font-weight:500;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn[disabled]{opacity:.5;cursor:wait}
+section{padding:80px 0;border-bottom:1px solid var(--line)}
+h2{margin:0 0 10px;font:600 clamp(36px,5vw,54px)/1.1 'Cormorant Garamond',Georgia,serif}
+.sub{max-width:36em;color:var(--stone);margin:0 0 32px;font:500 21px/1.5 'Cormorant Garamond',Georgia,serif}
+.tabs{display:flex;gap:10px;margin-bottom:28px;flex-wrap:wrap}
+.tab{padding:8px 22px;background:none;border:1px solid var(--line);cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px}
+.card{border:1px solid var(--line);display:flex;flex-direction:column}
+.card .ph{background:var(--panel);aspect-ratio:1;position:relative}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.sold{position:absolute;top:12px;left:12px;background:var(--ink);color:var(--paper);padding:2px 12px;font-size:14px}
+.card .m{padding:16px 18px 18px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{margin:0;font:600 24px 'Cormorant Garamond',Georgia,serif}
+.price{color:var(--goldtx);font-weight:500}
+.card .row{display:flex;gap:8px;margin-top:auto;padding-top:8px}
+.card .btn{padding:9px 16px;font-size:15px;flex:1;text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border:1px solid var(--line);background:none;cursor:pointer;font-size:14px}.chip[aria-pressed=true]{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold);font-weight:500}.dot{width:14px;height:14px;border-radius:50%;border:1px solid var(--line)}.crow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.cols{margin-top:18px}.cols>.btn{margin-top:12px}.old{color:var(--stone);text-decoration:line-through;font-size:15px;margin-left:8px;font-weight:400}.off{position:absolute;top:12px;right:12px;background:var(--gold);color:#0d0d0c;padding:3px 10px;font-weight:500;font-size:15px}.sale{background:var(--gold);color:#0d0d0c;padding:10px 16px;margin-bottom:24px;font-weight:500;text-align:center}.row input{min-width:0;flex:1}.empty{color:var(--stone);border:1px dashed var(--line);padding:48px 24px;text-align:center}
+.panel{background:var(--panel);border:1px solid var(--line);padding:28px;margin-bottom:40px}
+.panel h3{margin:0 0 16px;font:600 28px 'Cormorant Garamond',Georgia,serif}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;align-items:end}
+label{display:grid;gap:4px;font-size:14px;color:var(--stone)}
+input,select{padding:10px 12px;background:var(--paper);border:1px solid var(--line);border-radius:0;width:100%}
+.msg{margin:12px 0 0;font-size:14px;min-height:1.4em}
+.drawer{position:fixed;inset:0 0 0 auto;width:min(420px,100%);background:var(--paper);border-left:2px solid var(--gold);z-index:20;transform:translateX(100%);visibility:hidden;transition:transform .25s,visibility .25s;display:flex;flex-direction:column;padding:calc(20px + env(safe-area-inset-top,0px)) 22px calc(20px + env(safe-area-inset-bottom,0px))}
+.drawer.open{transform:none;visibility:visible}
+.drawer h3{margin:0 0 12px;font:600 30px 'Cormorant Garamond',Georgia,serif}
+.lines{flex:1;overflow:auto}
+.ln{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.ln img{width:56px;height:56px;object-fit:cover}
+.ln small{color:var(--stone)}
+.q{display:flex;align-items:center;gap:6px}
+.q button{width:28px;height:28px;border:1px solid var(--line);background:none;cursor:pointer}
+.tot{display:flex;justify-content:space-between;font-weight:500;padding:14px 0}
+.dr{display:grid;gap:10px}
+footer{padding:36px 0;font-size:14px;color:var(--stone)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+[hidden]{display:none!important}
+@media (max-width:640px){.hd .navlink{display:none}section{padding:60px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.drawer{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="emblem" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-linecap="round"><ellipse cx="100" cy="100" rx="92" ry="94" stroke-width="9"/><path d="M54 138C44 108 48 80 66 58C86 34 114 32 134 50C152 66 160 100 146 138" stroke-width="5"/><path d="M72 52h56v10h-6v30h-6V62h-8v32h-4V62h-8v32h-6V62h-8z" fill="currentColor" stroke="none"/><path d="M68 108c14-4 24-2 32 2c8-4 18-6 32-2c1 5 1 10-3 14c-1 12-8 18-20 17c-8-1-11-7-12-14c-1 7-4 13-12 14c-12 1-19-5-20-17c-4-4-4-9-3-14z" stroke-width="5" stroke-linejoin="round"/><path d="M82 156c12 7 24 7 36 0" stroke-width="5"/></symbol></svg>
+
+<header><div class="wrap">
+<a class="brand" href="#top" aria-label="Torera home"><svg><use href="#emblem"/></svg>TORERA</a>
+<div class="hd">
+<a class="navlink" href="#shop">Shop</a><a class="navlink" href="#visit">Contact</a>
+<button class="link" id="adminBtn">Admin</button>
+<button class="link" id="themeBtn" aria-label="Switch between light and dark mode">Dark</button>
+<button class="link" id="cartBtn" aria-label="Open cart">Cart<span class="count" id="cnt">0</span></button>
+</div></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<svg class="emblem" viewBox="0 0 200 200" role="img" aria-label="Torera emblem"><use href="#emblem"/></svg>
+<h1>TORERA</h1><div class="tag">SHADES &amp; MORE</div>
+<p class="lede">Sunglasses and face caps, chosen with an eye for the details that make a look last.</p>
+<a class="btn" href="#shop">Shop now</a>
+</div></div>
+
+<section id="shop"><div class="wrap">
+<div id="admin" class="panel" hidden>
+<div id="login"><h3>Admin login</h3><div class="f"><label>Password<input id="pw" type="password" autocomplete="current-password"></label><button class="btn" id="loginBtn" type="button">Log in</button></div><p class="msg" id="lMsg" role="status"></p></div>
+<div id="tools" hidden><h3>Add an item</h3>
+<div class="f">
+<label>Photo<input type="file" id="aPhoto" accept="image/*"></label>
+<label>Name<input id="aName" maxlength="60" placeholder="e.g. Aviator Gold"></label>
+<label>Type<select id="aCat"><option>Shades</option><option>Caps</option><option>Scarves</option><option>Headbands</option></select></label>
+<label>Sale price (₦)<input id="aPrice" type="number" min="0" step="100" inputmode="numeric"></label>
+<label>Old price (₦), optional<input id="aOld" type="number" min="0" step="100" inputmode="numeric"></label>
+</div>
+<div class="cols"><strong>Colours</strong> <small>(optional, add a photo if each colour looks different)</small><div id="aCols"></div><button class="btn line" id="aAddCol" type="button">+ Add colour</button> <button class="btn" id="aSave">Publish item</button></div>
+<p class="msg" id="aMsg" role="status"></p>
+<button class="btn line" id="logout" type="button">Log out</button></div>
+</div>
+<div id="saleBar" class="sale" hidden></div>
+<h2>Shop</h2>
+<p class="sub">Every item below is in the shop right now. Add what you like and send your order on WhatsApp.</p>
+<div class="tabs" id="tabs">
+<button class="tab" data-c="All" aria-pressed="true">All</button><button class="tab" data-c="Shades" aria-pressed="false">Shades</button><button class="tab" data-c="Caps" aria-pressed="false">Face caps</button><button class="tab" data-c="Scarves" aria-pressed="false">Scarves</button><button class="tab" data-c="Headbands" aria-pressed="false">Headbands</button>
+</div>
+<div class="grid" id="grid"></div>
+<div class="empty" id="empty" hidden>No items yet. Check back soon.</div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+<h2>Contact Torera</h2>
+<p class="sub">Questions about sizes, colours or delivery? Message us.</p>
+<p>WhatsApp: <a href="https://wa.me/2347041042965"><strong id="waTxt"></strong></a><br>Instagram: <a href="https://instagram.com/Torera_shadesandmore" target="_blank" rel="noopener">@Torera_shadesandmore</a><br>TikTok: <a href="https://www.tiktok.com/search?q=Torera%20shades%20and%20more" target="_blank" rel="noopener">Torera shades and more</a></p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Torera – Shades &amp; More</span><span>Nigeria</span></div></footer>
+
+<aside class="drawer" id="drawer" aria-label="Your cart">
+<h3>Your cart</h3>
+<div class="lines" id="lines"></div>
+<div class="tot"><span>Total</span><span id="tot">₦0</span></div>
+<div class="dr">
+<input id="cName" placeholder="Your name" autocomplete="name" aria-label="Your name">
+<input id="cAddr" placeholder="Delivery address" autocomplete="street-address" aria-label="Delivery address">
+<button class="btn" id="send">Send order on WhatsApp</button>
+<button class="btn line" id="close">Keep shopping</button>
+</div>
+</aside>
+
+<script>
+const WA="2347041042965";
+const $=id=>document.getElementById(id);
+const naira=n=>"₦"+Number(n).toLocaleString("en-NG");
+const HEX={black:"#111",white:"#fff",red:"#b3202a",burgundy:"#6e1423",brown:"#5b3a29",tan:"#c8a165",gold:"#c9a24b",silver:"#c0c0c0",pink:"#f0b6c4",blue:"#2a5db0",green:"#2f7a4d",orange:"#e87d2b",yellow:"#f1d04b",grey:"#888",gray:"#888",purple:"#6b3fa0",cream:"#f3ead7",beige:"#d9c3a0",leopard:"#b8863b",clear:"#e8eef0"};
+let items=[],cat="All",cart={},sel={},db=null,assets=null,admin=false;
+$("waTxt").textContent="0704 104 2965";
+try{cart=JSON.parse(localStorage.getItem("tcart2")||"{}")}catch(e){cart={}}
+const save=()=>{try{localStorage.setItem("tcart2",JSON.stringify(cart))}catch(e){}};
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+const colorOf=(i,n)=>(i.colors||[]).find(c=>c.name===n);
+const imgOf=(i,n)=>{const c=colorOf(i,n);return c&&c.img?c.img:i.img};
+function render(){
+  const g=$("grid");g.textContent="";
+  const mx=Math.max(0,...items.filter(x=>x.oldPrice>x.price).map(x=>Math.round((1-x.price/x.oldPrice)*100)));
+  $("saleBar").hidden=!mx;$("saleBar").textContent="Sale on now: up to "+mx+"% off";
+  const list=items.filter(i=>cat==="All"||i.category===cat);
+  $("empty").hidden=list.length>0;
+  list.forEach(i=>{
+    const cols=i.colors||[],chosen=sel[i.id]||(cols[0]&&cols[0].name)||"";
+    const c=el("article","card"),ph=el("div","ph"),im=el("img");
+    im.src=imgOf(i,chosen);im.alt=i.name+(chosen?" in "+chosen:"");im.loading="lazy";ph.append(im);
+    if(i.soldOut)ph.append(el("span","sold","Sold out"));
+    const m=el("div","m");const pr=el("div","price",naira(i.price));
+    if(i.oldPrice>i.price){const o=el("span","old",naira(i.oldPrice));o.title="Old price";pr.append(o);ph.append(el("span","off","-"+Math.round((1-i.price/i.oldPrice)*100)+"%"))}
+    m.append(el("h3",null,i.name),pr);
+    if(cols.length){
+      const ch=el("div","chips");ch.setAttribute("role","group");ch.setAttribute("aria-label","Choose a colour");
+      cols.forEach(k=>{const b=el("button","chip");b.type="button";b.setAttribute("aria-pressed",k.name===chosen);
+        const d=el("span","dot");d.style.background=HEX[k.name.toLowerCase()]||"var(--panel)";b.append(d,k.name);
+        b.onclick=()=>{sel[i.id]=k.name;render()};ch.append(b)});
+      m.append(ch);
+    }
+    const r=el("div","row"),b=el("button","btn",i.soldOut?"Unavailable":"Add to cart");
+    b.disabled=!!i.soldOut;
+    b.onclick=()=>{const k=i.id+"|"+chosen;cart[k]=cart[k]||{id:i.id,color:chosen,q:0};cart[k].q++;save();drawCart();openCart()};
+    r.append(b);
+    if(admin){
+      const t=el("button","btn line",i.soldOut?"Restock":"Sold out");t.onclick=()=>upd(i.id,{soldOut:!i.soldOut});
+      const d=el("button","btn line","Delete");d.onclick=()=>{if(d.dataset.s){del(i.id)}else{d.dataset.s=1;d.textContent="Confirm?"}};
+      r.append(t,d);m.append(r);
+      const pi=el("input");pi.type="number";pi.value=i.price;pi.min=0;pi.placeholder="Price";pi.setAttribute("aria-label","Sale price in naira");
+      const po=el("input");po.type="number";po.value=i.oldPrice||"";po.min=0;po.placeholder="Old price";po.setAttribute("aria-label","Old price before discount, leave empty for none");
+      const ps=el("button","btn line","Save prices");ps.onclick=()=>{const v=Number(pi.value),o=Number(po.value)||0;if(v>0){upd(i.id,{price:v,oldPrice:o>v?o:0});ps.textContent="Saved"}};
+      const r2=el("div","row");r2.append(pi,po,ps);m.append(r2);
+    }else m.append(r);
+    c.append(ph,m);g.append(c);
+  });
+  drawCart();
+}
+function drawCart(){
+  const L=$("lines");L.textContent="";let total=0,n=0;
+  Object.keys(cart).forEach(k=>{
+    const e=cart[k],i=items.find(x=>x.id===e.id);if(!i)return;
+    total+=i.price*e.q;n+=e.q;
+    const row=el("div","ln"),im=el("img");im.src=imgOf(i,e.color);im.alt="";
+    const info=el("div");info.append(el("div",null,i.name),el("small",null,(e.color?e.color+" · ":"")+naira(i.price)));
+    const qd=el("div","q"),mi=el("button",null,"−"),pl=el("button",null,"+");
+    mi.setAttribute("aria-label","Remove one");pl.setAttribute("aria-label","Add one");
+    mi.onclick=()=>{e.q--;if(e.q<=0)delete cart[k];save();drawCart()};
+    pl.onclick=()=>{e.q++;save();drawCart()};
+    qd.append(mi,el("span",null,e.q),pl);row.append(im,info,qd);L.append(row);
+  });
+  if(!n)L.append(el("p","sub","Your cart is empty."));
+  $("tot").textContent=naira(total);$("cnt").textContent=n;$("send").disabled=!n;
+}
+const openCart=()=>$("drawer").classList.add("open");
+$("cartBtn").onclick=openCart;$("close").onclick=()=>$("drawer").classList.remove("open");
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("close").click()});
+$("tabs").onclick=e=>{const b=e.target.closest(".tab");if(!b)return;cat=b.dataset.c;
+  document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-pressed",t===b));render()};
+$("send").onclick=()=>{
+  let lines=[],total=0;
+  Object.keys(cart).forEach(k=>{const e=cart[k],i=items.find(x=>x.id===e.id);if(i){lines.push(e.q+" x "+i.name+(e.color?" ("+e.color+")":"")+" - "+naira(i.price*e.q));total+=i.price*e.q}});
+  const txt="Hello Torera, I would like to order:\n"+lines.join("\n")+"\nTotal: "+naira(total)+"\nName: "+($("cName").value||"-")+"\nAddress: "+($("cAddr").value||"-");
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(txt),"_blank","noopener");
+};
+function shrink(file){return new Promise((res,rej)=>{
+  const im=new Image(),u=URL.createObjectURL(file);
+  im.onload=()=>{const s=Math.min(1,1100/Math.max(im.width,im.height)),c=document.createElement("canvas");
+    c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);
+    c.toBlob(b=>b?res(b):rej(new Error("Could not read image")),"image/jpeg",.85);URL.revokeObjectURL(u)};
+  im.onerror=()=>rej(new Error("Could not read image"));im.src=u})}
+let token="";try{token=sessionStorage.getItem("ttok")||""}catch(e){}
+async function api(path,opt={}){
+  const r=await fetch("/api/"+path,{...opt,headers:{...(opt.headers||{}),...(token?{Authorization:"Bearer "+token}:{})}});
+  const j=await r.json().catch(()=>null);
+  if(!r.ok)throw new Error((j&&j.error)||"Request failed");return j}
+const persist=()=>api("products",{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify(items)});
+const fail=e=>{$("admin").hidden=false;$("aMsg").textContent="Could not save: "+e.message+". Try logging out and in again."};
+async function upd(id,patch){const i=items.find(x=>x.id===id);if(!i)return;Object.assign(i,patch);render();try{await persist()}catch(e){fail(e)}}
+async function del(id){items=items.filter(x=>x.id!==id);render();try{await persist()}catch(e){fail(e)}}
+const up1=async f=>(await api("upload",{method:"POST",headers:{"content-type":"image/jpeg"},body:await shrink(f)})).url;
+function addColRow(){
+  const r=el("div","crow"),n=el("input"),f=el("input");
+  n.placeholder="Colour, e.g. Black";n.maxLength=24;n.setAttribute("aria-label","Colour name");
+  f.type="file";f.accept="image/*";f.setAttribute("aria-label","Photo for this colour");
+  r.append(n,f);$("aCols").append(r);
+}
+$("aAddCol").onclick=addColRow;
+$("adminBtn").onclick=()=>{$("admin").hidden=!$("admin").hidden;if(!$("aCols").children.length)addColRow()};
+$("aSave").onclick=async()=>{
+  const f=$("aPhoto").files[0],name=$("aName").value.trim(),price=Number($("aPrice").value),m=$("aMsg"),b=$("aSave");
+  if(!f||!name||!(price>0)){m.textContent="Add a main photo, a name and a price above zero.";return}
+  b.disabled=true;m.textContent="Uploading…";
+  try{
+    const img=await up1(f),colors=[];
+    for(const r of $("aCols").children){
+      const cn=r.children[0].value.trim();if(!cn)continue;
+      const k={name:cn},cf=r.children[1].files[0];if(cf)k.img=await up1(cf);colors.push(k);
+    }
+    items.unshift({id:"p"+Date.now(),name,category:$("aCat").value,price,oldPrice:(Number($("aOld").value)>price?Number($("aOld").value):0),img,colors,soldOut:false,at:Date.now()});await persist();render();
+    m.textContent="Published. It is live in the shop.";
+    $("aPhoto").value="";$("aName").value="";$("aPrice").value="";$("aOld").value="";$("aCols").textContent="";addColRow();
+  }catch(e){m.textContent="Upload failed: "+(e&&e.message||"try again")}
+  b.disabled=false;
+};
+function setTheme(t){document.documentElement.dataset.theme=t;$("themeBtn").textContent=t==="dark"?"Light":"Dark";try{localStorage.setItem("ttheme",t)}catch(e){}}
+let th="light";try{th=localStorage.getItem("ttheme")||"light"}catch(e){}
+setTheme(th);$("themeBtn").onclick=()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+render();
+function showAdmin(){admin=!!token;$("login").hidden=admin;$("tools").hidden=!admin;render()}
+$("loginBtn").onclick=async()=>{const m=$("lMsg");m.textContent="Checking…";
+  try{const r=await api("login",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({password:$("pw").value})});
+    token=r.token;try{sessionStorage.setItem("ttok",token)}catch(e){}$("pw").value="";m.textContent="";showAdmin()}
+  catch(e){m.textContent=e.message}};
+$("pw").addEventListener("keydown",e=>{if(e.key==="Enter")$("loginBtn").click()});
+$("logout").onclick=()=>{token="";try{sessionStorage.removeItem("ttok")}catch(e){}showAdmin()};
+async function load(){
+  let d=null;try{d=await api("products")}catch(e){}
+  if(!d){try{d=await (await fetch("/seed/products.json")).json()}catch(e){d=[]}}
+  items=d.sort((a,b)=>(b.at||0)-(a.at||0));render()}
+showAdmin();load();
+</script>
+</body>
+</html>
